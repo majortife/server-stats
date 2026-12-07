@@ -12,7 +12,7 @@ A Bash script that inspects and reports core Linux server performance and securi
 ## Installation & Usage
 
 ```bash
-git clone [https://github.com/majortife/server-stats.git](https://github.com/majortife/server-stats.git)
+git clone https://github.com/majortife/server-stats.git
 cd server-stats
 chmod +x server-stats.sh
 ```
